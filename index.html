@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vizenta · pizzería en Temuco</title>
+  <meta name="description" content="Vizenta, pizzería en Temuco. Delivery y para llevar. Pida por WhatsApp.">
+  <meta name="theme-color" content="#f0e8db">
+  <meta property="og:title" content="Vizenta · pizzería en Temuco">
+  <meta property="og:description" content="Vizenta, pizzería en Temuco. Delivery y para llevar. Pida por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dylazsn-web.github.io/vizenta-demo/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="./img/logo.jpg" type="image/jpeg">
+  <link rel="preload" href="./img/sabor-1.webp" as="image" type="image/webp" fetchpriority="high">
+  <style>html:root{--vermelho:#e3262e;--vermelho-press:#bf2027}</style>
+  <script type="module" crossorigin src="./assets/index-DMhwkihJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CRKdNPyQ.css">
+</head>
+<body class="is-loading">
+  <a class="skip" href="#pedido" data-go="pedido" data-focus=".opt__link">Ir al pedido</a>
+
+  <header class="nav" data-theme="claro">
+    <nav class="nav__links" aria-label="Secciones">
+      <a class="lnk" href="#cardapio" data-go="cardapio" data-focus=".plate-hit">Menú</a>
+      <a class="lnk" href="#forno" data-go="forno">Horno</a>
+      <a class="lnk" href="#pedido" data-go="pedido" data-focus=".opt__link">Pedir</a>
+    </nav>
+    <p class="nav__hours">Atendiendo todos los días, 12:30 a 15:30 y 17:00 a 22:30</p>
+  </header>
+
+  <main>
+    <!-- El escenario: un solo pin, del hero a la tarjeta de pedido. La pizza atraviesa todas las escenas. -->
+    <section class="film" id="topo" aria-label="Vizenta: del horno a la caja">
+      <div class="stage">
+        <div class="stage__bg" aria-hidden="true"></div>
+
+        <!-- capas de atrás: la palabra, los nombres de los sabores y la ventana (horno, masa, caja) -->
+        <h1 class="word" data-rise><span class="word__in">Vizenta</span></h1>
+
+        <div class="names" aria-hidden="true">
+          <p class="name" data-rise data-i="0"><span class="name__in">Berenjena y pesto</span></p>
+          <p class="name" data-rise data-i="1"><span class="name__in">Betarraga</span></p>
+          <p class="name" data-rise data-i="2"><span class="name__in">Zapallo</span></p>
+          <p class="name" data-rise data-i="3"><span class="name__in">BBQ burger</span></p>
+        </div>
+
+        <div class="win" aria-hidden="true">
+          <div class="win__layer win__layer--forno"><img src="./img/forno.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--massa"><img src="./img/massa.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--kraft"></div>
+          <div class="win__layer win__layer--caixa"><img src="./img/caixa-base.webp" alt="" width="1200" height="1200" decoding="async"></div>
+          <i class="win__lip"></i>
+        </div>
+
+        <!-- la pizza: entera, en porciones y en el plato giratorio del menú -->
+        <div class="pz" aria-hidden="true">
+          <i class="pz__shadow"></i>
+          <div class="pz__body">
+            <img class="pz__whole" src="./img/sabor-1.webp" alt="" width="1400" height="1400" decoding="async">
+            <div class="pz__slices"></div>
+            <div class="pz__cuts"><i></i><i></i><i></i><i></i></div>
+            <i class="pz__fire"></i>
+          </div>
+        </div>
+
+        <div class="platter" aria-hidden="true">
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-1.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-2.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-3.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-4.webp" alt="" width="1400" height="1400" decoding="async"></div>
+        </div>
+
+        <!-- capas del frente: la tapa de la caja y la tarjeta de pedido -->
+        <div class="lid" aria-hidden="true">
+          <div class="lid__flap">
+            <div class="lid__face lid__face--out"><span class="stamp">Vizenta</span><i class="lid__shade"></i></div>
+            <div class="lid__face lid__face--in"><i class="lid__shade"></i></div>
+          </div>
+        </div>
+
+        <!-- textos de cada escena (entran y salen por hito) -->
+        <div class="loader" aria-hidden="true">
+          <p class="loader__count"><span class="loader__num" data-to="100">0</span>&nbsp;%</p>
+          <p class="loader__cap">calentando el horno</p>
+        </div>
+
+        <div class="hero">
+          <p class="hero__left side">Pizzas de masa propia,<br>pastas y gnocchi,<br>en Temuco.</p>
+          <p class="hero__right side">Delivery y para llevar<br><a class="lnk" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pida por WhatsApp</a></p>
+          <div class="cta-row"><a class="btn hero__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Hacer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+        </div>
+
+        <div class="corte">
+          <h2 class="corte__title title">Hecha para<br>compartir.</h2>
+          <p class="corte__text side">Entera, en la mesa o en la casa.</p>
+        </div>
+
+        <section class="menu" id="cardapio" aria-label="Menú">
+          <h2 class="sr-only">Menú: 4 sabores</h2>
+          <button class="plate-hit" type="button" aria-label="Girar el plato al siguiente sabor"></button>
+          <ol class="menu__list">
+            <li class="flavor" data-i="0">
+              <h3 class="sr-only">Berenjena y pesto</h3>
+              <p class="flavor__step">Sabor 1 de 4</p>
+              <p class="flavor__desc side">Salsa pomodoro, mozzarella, tomates cherry confitados, pesto de albahaca y berenjenas.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20pedir%20una%20pizza%20Berenjena%20y%20pesto%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir berenjena y pesto</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="1">
+              <h3 class="sr-only">Betarraga y queso azul</h3>
+              <p class="flavor__step">Sabor 2 de 4</p>
+              <p class="flavor__desc side">Puré de betarraga, champiñones, queso azul y salsa pomodoro.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20pedir%20una%20pizza%20Betarraga%20y%20queso%20azul%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir betarraga y queso azul</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="2">
+              <h3 class="sr-only">Zapallo y tocino</h3>
+              <p class="flavor__step">Sabor 3 de 4</p>
+              <p class="flavor__desc side">Salsa de tomate, mozzarella, crema de zapallo y tocino crujiente.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20pedir%20una%20pizza%20Zapallo%20y%20tocino%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir zapallo y tocino</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="3">
+              <h3 class="sr-only">BBQ burger</h3>
+              <p class="flavor__step">Sabor 4 de 4</p>
+              <p class="flavor__desc side">Salsa pomodoro, queso, carne de hamburguesa, cebolla y salsa BBQ.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20pedir%20una%20pizza%20BBQ%20burger%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir BBQ burger</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="forno" id="forno" aria-label="Horno">
+          <h2 class="forno__title title">Directo<br><em>del horno.</em></h2>
+          <p class="forno__text side">Pídala por WhatsApp con el sabor que más le guste.</p>
+        </section>
+
+        <section class="massa" aria-label="Masa">
+          <h2 class="massa__num" data-rise><span class="massa__in">Masa</span></h2>
+          <p class="massa__cap">de la casa</p>
+          <p class="massa__glass">Con la receta original de Vizenta. Y los 29 de cada mes, día del gnocchi.</p>
+        </section>
+
+        <section class="order" id="pedido" aria-label="Pedido">
+          <div class="order__card">
+            <div class="order__head">
+              <span class="stamp order__stamp" aria-hidden="true">Vizenta</span>
+              <h2 class="order__title title">¿Cómo prefiere<br>su pedido?</h2>
+            </div>
+            <ul class="order__opts">
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20pedir%20una%20pizza%20para%20delivery." target="_blank" rel="noopener">
+                  <span class="opt__name">Delivery</span>
+                  <span class="opt__desc">Pídala por WhatsApp y se la llevamos.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20pedir%20una%20pizza%20para%20retirar%20en%20el%20local." target="_blank" rel="noopener">
+                  <span class="opt__name">Para llevar</span>
+                  <span class="opt__desc">Pídala y retírela en Paseo Las Lomas, local 7 (Av. Gabriela Mistral 02681).</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt" id="reservas">
+                <a class="opt__link" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">
+                  <span class="opt__name">Pedir por WhatsApp</span>
+                  <span class="opt__desc">Escríbanos su pedido por WhatsApp.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <i class="stage__dim" aria-hidden="true"></i>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página: el espejo del hero. La palabra crece detrás de las colinas del grabado. -->
+  <footer class="rodape">
+    <div class="rodape__tear" aria-hidden="true"></div>
+    <div class="rodape__top">
+      <p class="rodape__lead title">Usted pide,<br>nosotros horneamos.</p>
+      <a class="btn rodape__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Hacer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="rodape__info">
+      <p><span class="rodape__k">Horario</span>Todos los días, 12:30 a 15:30 y 17:00 a 22:30</p>
+      <p><span class="rodape__k">Dirección</span>Paseo Las Lomas, local 7 (Av. Gabriela Mistral 02681), Temuco</p>
+      <p><span class="rodape__k">Pedidos</span><a class="lnk" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">+56 9 9979 6234</a></p>
+      <p><span class="rodape__k">Síganos</span><a class="lnk" href="https://www.instagram.com/vizenta_temuco/" target="_blank" rel="noopener">Instagram</a><span class="rodape__sep" aria-hidden="true">·</span><a class="lnk" href="https://wa.me/56999796234?text=Hola%20Vizenta%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <div class="rodape__scene">
+      <p class="rodape__word" data-rise aria-hidden="true"><span class="rodape__in">Vizenta</span></p>
+      <img class="rodape__land" src="./img/gravura.webp" alt="Grabado de campos de trigo, plantas de tomate y una casa con horno de leña" width="2000" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="rodape__end">
+      <p>© 2026 Vizenta · Fotos ilustrativas</p>
+      <a class="lnk" href="#topo" data-go="topo">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
